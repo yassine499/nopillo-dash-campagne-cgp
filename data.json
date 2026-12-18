@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "CGP · Collecte avis IRPP",
-  "generated_at": "2026-12-18T12:35:46.998254+00:00",
+  "generated_at": "2026-12-18T18:04:43.122983+00:00",
   "collected": true,
   "source": "HubSpot · appartenance aux listes statiques, intersections calculées côté portail",
   "primary_axis": "cohort",
@@ -36,7 +36,7 @@
  ],
  "dedup": {
   "contacts": 2941,
-  "replies": 1963,
+  "replies": 1964,
   "avis": 1050,
   "decla": 101,
   "non_detectes": 274
@@ -238,7 +238,7 @@
      "version": null,
      "enrolled": 530,
      "active": 0,
-     "replies": 364,
+     "replies": 365,
      "avis": 220,
      "decla": 18,
      "non_detectes": 45,
@@ -246,7 +246,7 @@
      "status": "TERMINE"
     }
    ],
-   "replies": 616,
+   "replies": 617,
    "reply_curve": [
     {
      "day": 0,
@@ -290,73 +290,73 @@
     },
     {
      "day": 8,
-     "count": 234,
-     "share": 25.49
+     "count": 233,
+     "share": 25.38
     },
     {
      "day": 9,
-     "count": 247,
-     "share": 26.91
+     "count": 246,
+     "share": 26.8
     },
     {
      "day": 10,
-     "count": 260,
-     "share": 28.32
+     "count": 259,
+     "share": 28.21
     },
     {
      "day": 11,
-     "count": 286,
-     "share": 31.15
+     "count": 285,
+     "share": 31.05
     },
     {
      "day": 12,
-     "count": 295,
-     "share": 32.14
+     "count": 294,
+     "share": 32.03
     },
     {
      "day": 13,
+     "count": 304,
+     "share": 33.12
+    },
+    {
+     "day": 14,
      "count": 305,
      "share": 33.22
     },
     {
-     "day": 14,
-     "count": 306,
-     "share": 33.33
-    },
-    {
      "day": 15,
-     "count": 310,
-     "share": 33.77
+     "count": 309,
+     "share": 33.66
     },
     {
      "day": 16,
-     "count": 320,
-     "share": 34.86
+     "count": 319,
+     "share": 34.75
     },
     {
      "day": 17,
-     "count": 327,
-     "share": 35.62
+     "count": 326,
+     "share": 35.51
     },
     {
      "day": 18,
-     "count": 332,
-     "share": 36.17
+     "count": 331,
+     "share": 36.06
     },
     {
      "day": 19,
-     "count": 338,
-     "share": 36.82
+     "count": 337,
+     "share": 36.71
     },
     {
      "day": 20,
-     "count": 342,
-     "share": 37.25
+     "count": 341,
+     "share": 37.15
     },
     {
      "day": 21,
-     "count": 345,
-     "share": 37.58
+     "count": 344,
+     "share": 37.47
     }
    ]
   },
