@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "CGP · Collecte avis IRPP",
-  "generated_at": "2026-12-23T19:56:26.405818+00:00",
+  "generated_at": "2026-12-24T13:44:40.017060+00:00",
   "collected": true,
   "source": "HubSpot · appartenance aux listes statiques, intersections calculées côté portail",
   "primary_axis": "cohort",
@@ -36,7 +36,7 @@
  ],
  "dedup": {
   "contacts": 2941,
-  "replies": 1969,
+  "replies": 1972,
   "avis": 1050,
   "decla": 101,
   "non_detectes": 274
@@ -377,7 +377,7 @@
      "version": "A",
      "enrolled": 1000,
      "active": 0,
-     "replies": 573,
+     "replies": 576,
      "avis": 306,
      "decla": 30,
      "non_detectes": 70,
@@ -385,7 +385,7 @@
      "status": "TERMINE"
     }
    ],
-   "replies": 573,
+   "replies": 576,
    "reply_curve": [
     {
      "day": 0,
@@ -593,48 +593,48 @@
     },
     {
      "day": 13,
-     "count": 240,
-     "share": 27.94
+     "count": 239,
+     "share": 27.82
     },
     {
      "day": 14,
-     "count": 278,
-     "share": 32.36
+     "count": 277,
+     "share": 32.25
     },
     {
      "day": 15,
-     "count": 282,
-     "share": 32.83
+     "count": 281,
+     "share": 32.71
     },
     {
      "day": 16,
-     "count": 284,
-     "share": 33.06
+     "count": 283,
+     "share": 32.95
     },
     {
      "day": 17,
-     "count": 291,
-     "share": 33.88
+     "count": 290,
+     "share": 33.76
     },
     {
      "day": 18,
-     "count": 297,
-     "share": 34.58
+     "count": 296,
+     "share": 34.46
     },
     {
      "day": 19,
-     "count": 304,
-     "share": 35.39
+     "count": 303,
+     "share": 35.27
     },
     {
      "day": 20,
-     "count": 308,
-     "share": 35.86
+     "count": 307,
+     "share": 35.74
     },
     {
      "day": 21,
-     "count": 313,
-     "share": 36.44
+     "count": 312,
+     "share": 36.32
     }
    ]
   }
