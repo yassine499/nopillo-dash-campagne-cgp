@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "CGP · Collecte avis IRPP",
-  "generated_at": "2026-12-29T01:04:19.400795+00:00",
+  "generated_at": "2026-12-29T14:56:07.608804+00:00",
   "collected": true,
   "source": "HubSpot · appartenance aux listes statiques, intersections calculées côté portail",
   "primary_axis": "cohort",
@@ -583,58 +583,58 @@
     },
     {
      "day": 11,
-     "count": 182,
-     "share": 21.19
+     "count": 181,
+     "share": 21.07
     },
     {
      "day": 12,
-     "count": 204,
-     "share": 23.75
+     "count": 203,
+     "share": 23.63
     },
     {
      "day": 13,
-     "count": 239,
-     "share": 27.82
+     "count": 238,
+     "share": 27.71
     },
     {
      "day": 14,
-     "count": 277,
-     "share": 32.25
+     "count": 276,
+     "share": 32.13
     },
     {
      "day": 15,
-     "count": 281,
-     "share": 32.71
+     "count": 280,
+     "share": 32.6
     },
     {
      "day": 16,
-     "count": 283,
-     "share": 32.95
+     "count": 282,
+     "share": 32.83
     },
     {
      "day": 17,
-     "count": 290,
-     "share": 33.76
+     "count": 289,
+     "share": 33.64
     },
     {
      "day": 18,
-     "count": 296,
-     "share": 34.46
+     "count": 295,
+     "share": 34.34
     },
     {
      "day": 19,
-     "count": 303,
-     "share": 35.27
+     "count": 302,
+     "share": 35.16
     },
     {
      "day": 20,
-     "count": 307,
-     "share": 35.74
+     "count": 306,
+     "share": 35.62
     },
     {
      "day": 21,
-     "count": 312,
-     "share": 36.32
+     "count": 311,
+     "share": 36.2
     }
    ]
   }
