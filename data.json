@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "CGP · Collecte avis IRPP",
-  "generated_at": "2027-01-01T14:52:59.498497+00:00",
+  "generated_at": "2027-01-01T21:40:48.837541+00:00",
   "collected": true,
   "source": "HubSpot · appartenance aux listes statiques, intersections calculées côté portail",
   "primary_axis": "cohort",
@@ -35,7 +35,7 @@
   }
  ],
  "dedup": {
-  "contacts": 2941,
+  "contacts": 2940,
   "replies": 1978,
   "avis": 1050,
   "decla": 101,
@@ -479,23 +479,23 @@
     },
     {
      "day": 18,
-     "count": 284,
-     "share": 28.4
+     "count": 283,
+     "share": 28.3
     },
     {
      "day": 19,
-     "count": 299,
-     "share": 29.9
+     "count": 298,
+     "share": 29.8
     },
     {
      "day": 20,
-     "count": 308,
-     "share": 30.8
+     "count": 307,
+     "share": 30.7
     },
     {
      "day": 21,
-     "count": 309,
-     "share": 30.9
+     "count": 308,
+     "share": 30.8
     }
    ]
   },
@@ -588,53 +588,53 @@
     },
     {
      "day": 12,
-     "count": 202,
-     "share": 23.52
+     "count": 201,
+     "share": 23.4
     },
     {
      "day": 13,
-     "count": 236,
-     "share": 27.47
+     "count": 235,
+     "share": 27.36
     },
     {
      "day": 14,
-     "count": 273,
-     "share": 31.78
+     "count": 272,
+     "share": 31.66
     },
     {
      "day": 15,
-     "count": 277,
-     "share": 32.25
+     "count": 276,
+     "share": 32.13
     },
     {
      "day": 16,
-     "count": 279,
-     "share": 32.48
+     "count": 278,
+     "share": 32.36
     },
     {
      "day": 17,
-     "count": 286,
-     "share": 33.29
+     "count": 285,
+     "share": 33.18
     },
     {
      "day": 18,
-     "count": 292,
-     "share": 33.99
+     "count": 291,
+     "share": 33.88
     },
     {
      "day": 19,
-     "count": 299,
-     "share": 34.81
+     "count": 298,
+     "share": 34.69
     },
     {
      "day": 20,
-     "count": 303,
-     "share": 35.27
+     "count": 302,
+     "share": 35.16
     },
     {
      "day": 21,
-     "count": 308,
-     "share": 35.86
+     "count": 307,
+     "share": 35.74
     }
    ]
   }
